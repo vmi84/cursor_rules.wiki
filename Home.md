@@ -1,9 +1,5 @@
 Welcome to the cursor_rules wiki!
 
-Since I can’t directly interact with your GitHub repository or execute commands on your machine, I’ll guide you through performing the steps yourself to add the `.cursorrules` template to `github.com/vmi84/cursor_rules` (noting your typo `cursor_rules` instead of `cursor-rules`, but I’ll assume you meant the latter as per earlier context) and create a commit tag `1.0`. I’ll provide exact commands and instructions based on the steps we’ve outlined, assuming you’re working on a Unix-based system (macOS/Linux) or can adapt for Windows (e.g., via Git Bash). As of April 6, 2025, 04:10 AM PDT, here’s how to do it:
-
----
-
 ### Step-by-Step Execution with Commit Tag 1.0
 
 #### Step 1: Create the GitHub Repository (Already Done)
